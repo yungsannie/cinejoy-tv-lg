@@ -1,0 +1,28 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "com.sander.cinejoy",
+      "title": "Cinejoy",
+      "description": "Lightweight remote-friendly Cinejoy launcher for LG webOS TV",
+      "manifest": {
+        "id": "com.sander.cinejoy",
+        "version": "1.1.2",
+        "type": "web",
+        "title": "Cinejoy",
+        "appDescription": "Lightweight remote-friendly Cinejoy launcher for LG webOS TV",
+        "sourceUrl": "https://github.com/yungsannie/cinejoy-tv-lg",
+        "rootRequired": false,
+        "ipkUrl": "https://raw.githubusercontent.com/yungsannie/cinejoy-tv-lg/main/com.sander.cinejoy_1.1.2_all.ipk",
+        "ipkHash": {
+          "sha256": "116cc586905d3860845ce7db42ba0e0638cd732d9a0f6911b5bacb5e84132068"
+        }
+      }
+    }
+  ]
+}
