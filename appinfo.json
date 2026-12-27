@@ -1,0 +1,13 @@
+{
+  "id": "com.sander.cinejoy",
+  "version": "2.0.0",
+  "vendor": "Sander",
+  "type": "web",
+  "main": "index.html",
+  "title": "Cinejoy",
+  "icon": "icon.png",
+  "largeIcon": "icon.png",
+  "resolution": "1920x1080",
+  "transparent": false,
+  "disableBackHistoryAPI": false
+}

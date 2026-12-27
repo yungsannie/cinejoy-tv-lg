@@ -1,0 +1,9 @@
+CINEJOY webOS 2.0.0
+
+1. Install com.sander.cinejoy_2.0.0_all.ipk using your existing LG Homebrew/IPK installer.
+2. Launch Cinejoy.
+3. On first launch, enter your TMDB API Read Access Token in Settings.
+4. Save and wait for the catalogue to load.
+
+The TMDB token is not included in the package. Obtain it from your TMDB account's API settings.
+The app opens the matching Cinejoy title page when Open on Cinejoy is selected.
