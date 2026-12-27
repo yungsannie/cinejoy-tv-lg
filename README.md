@@ -1,1 +1,0 @@
-# cinejoy-tv-lg
