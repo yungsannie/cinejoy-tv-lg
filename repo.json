@@ -9,18 +9,18 @@
     {
       "id": "com.sander.cinejoy",
       "title": "Cinejoy",
-      "description": "TMDB-powered Cinejoy catalogue app for LG webOS TV",
+      "description": "Cinematic Cinejoy catalogue for LG webOS TV",
       "manifest": {
         "id": "com.sander.cinejoy",
-        "version": "2.0.0",
+        "version": "3.0.0",
         "type": "web",
         "title": "Cinejoy",
-        "appDescription": "TMDB-powered Cinejoy catalogue app for LG webOS TV",
+        "appDescription": "Cinematic movie and series discovery for TV",
         "sourceUrl": "https://github.com/yungsannie/cinejoy-tv-lg",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/yungsannie/cinejoy-tv-lg/releases/download/Lg/com.sander.cinejoy_2.0.0_all.ipk",
+        "ipkUrl": "https://github.com/yungsannie/cinejoy-tv-lg/releases/download/Lg/com.sander.cinejoy_3.0.0_all.ipk",
         "ipkHash": {
-          "sha256": "534daf275b6320556afa8cbaf70aca082ceffd5ff0b512508e24a6e81d353293"
+          "sha256": "a35c96da7512688f066208136e1c63a0d4db5ad773295eb9999b4f185d524676"
         }
       }
     }

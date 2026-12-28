@@ -1,9 +1,10 @@
-CINEJOY webOS 2.0.0
+CINEJOY webOS TV 3.0.0
 
-1. Install com.sander.cinejoy_2.0.0_all.ipk using your existing LG Homebrew/IPK installer.
-2. Launch Cinejoy.
-3. On first launch, enter your TMDB API Read Access Token in Settings.
-4. Save and wait for the catalogue to load.
+RECOMMENDED: On a Windows PC, install LG's official webOS TV CLI, extract this ZIP, open PowerShell in the extracted folder, and run:
+  ./build-windows.ps1
 
-The TMDB token is not included in the package. Obtain it from your TMDB account's API settings.
-The app opens the matching Cinejoy title page when Open on Cinejoy is selected.
+Use the .ipk generated in output/. LG's documented developer workflow installs it over the Developer Mode connection with ares-install and launches it with ares-launch.
+
+FIRST LAUNCH: Open Settings and enter your TMDB API Read Access Token from https://www.themoviedb.org/settings/api
+
+PLAYBACK: The app opens Cinejoy's own /watch/movie/{TMDB_ID} or /watch/tv/{TMDB_ID} page. Availability and player compatibility depend on Cinejoy/provider sources and cannot be guaranteed by this catalogue app.
